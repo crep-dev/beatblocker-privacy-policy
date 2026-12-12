@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="color-scheme" content="dark" />
+  <meta name="theme-color" content="#0d0d0d" />
+  <meta name="description" content="Privacy Policy for BeatBlocker — a rhythm arcade game by Crep. Offline gameplay, local storage, ads via Google AdMob." />
+  <title>Privacy Policy — BeatBlocker</title>
+  <style>
+    /* ===== Base ===== */
+    :root {
+      --bg: #0d0d0d;
+      --card-a: #1e1e1e;
+      --card-b: #161616;
+      --border: #333;
+      --border-hover: #555;
+      --text: #ffffff;
+      --text-2: #aaaaaa;
+      --text-3: #888888;
+      --text-footer: #666;
+      /* Crep brand accent — violet */
+      --accent-a: #c084fc;
+      --accent-b: #a855f7;
+      --accent-link: #d8b4fe;
+      --accent-link-hover: #e9d5ff;
+      --accent-aura: rgba(168, 85, 247, 0.12);
+      --ease-std: cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      padding-bottom: 4rem;
+      background-color: var(--bg);
+      background-image:
+        radial-gradient(circle at 0% 0%, rgba(192, 132, 252, 0.10), transparent 45%),
+        radial-gradient(circle at 100% 100%, rgba(168, 85, 247, 0.09), transparent 45%);
+      background-attachment: fixed;
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    a {
+      color: var(--accent-link);
+      text-decoration: none;
+      border-bottom: 1px solid rgba(216, 180, 254, 0.30);
+      transition: color 0.2s ease, border-color 0.2s ease;
+    }
+    a:hover { color: var(--accent-link-hover); border-bottom-color: var(--accent-link-hover); }
+
+    :focus-visible {
+      outline: 2px solid var(--accent-a);
+      outline-offset: 3px;
+      border-radius: 4px;
+    }
+
+    /* ===== Container ===== */
+    .container {
+      width: 90%;
+      max-width: 640px;
+      margin: 0 auto;
+      padding-top: 80px;
+    }
+
+    /* ===== Header ===== */
+    .page-header { text-align: center; margin-bottom: 1.75rem; }
+
+    h1 {
+      margin: 0 0 0.5rem;
+      font-size: 2.2rem;
+      font-weight: 400;
+      letter-spacing: -0.02em;
+      line-height: 1.15;
+      background: linear-gradient(135deg, #ffffff 0%, #999999 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+      color: transparent;
+    }
+    .subtitle {
+      margin: 0;
+      color: var(--text-3);
+      font-size: 1rem;
+      font-weight: 400;
+    }
+
+    /* ===== Meta card ===== */
+    .meta-card {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+      gap: 1rem 1.5rem;
+      margin: 1.75rem 0 0;
+      padding: 1.1rem 1.25rem;
+      background: rgba(30, 30, 30, 0.65);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      text-align: left;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25);
+    }
+    .meta-item { display: flex; flex-direction: column; gap: 0.2rem; min-width: 0; }
+    .meta-label {
+      font-size: 0.7rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--text-3);
+      font-weight: 500;
+    }
+    .meta-value {
+      font-size: 0.9rem;
+      color: var(--text);
+      font-weight: 500;
+      word-break: break-word;
+    }
+    .meta-link { border-bottom: none; }
+    .meta-link:hover { border-bottom: none; }
+
+    /* ===== Intro card ===== */
+    .intro-card {
+      position: relative;
+      margin: 0 0 1.25rem;
+      padding: 1.1rem 1.35rem 1.1rem 1.6rem;
+      background: linear-gradient(145deg, var(--card-a) 0%, var(--card-b) 100%);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      overflow: hidden;
+    }
+    .intro-card::before {
+      content: "";
+      position: absolute;
+      left: 0; top: 0; bottom: 0;
+      width: 3px;
+      background: linear-gradient(180deg, var(--accent-a), var(--accent-b));
+    }
+    .intro-card p {
+      margin: 0.5rem 0;
+      color: var(--text-2);
+      font-size: 0.9rem;
+      line-height: 1.6;
+    }
+    .intro-card p:first-child { margin-top: 0; }
+    .intro-card p:last-child { margin-bottom: 0; }
+
+    /* ===== Policy cards ===== */
+    .policy-list {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    .policy-card {
+      background: linear-gradient(145deg, var(--card-a) 0%, var(--card-b) 100%);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 1.1rem 1.25rem 1.15rem;
+      transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+      animation: slideIn 0.65s var(--ease-std) backwards;
+    }
+    .policy-card:hover {
+      transform: translateY(-2px);
+      border-color: var(--border-hover);
+      box-shadow:
+        0 10px 24px rgba(0, 0, 0, 0.45),
+        0 0 24px var(--accent-aura);
+    }
+
+    @keyframes slideIn {
+      from { opacity: 0; transform: translateY(24px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+
+    .card-header {
+      display: flex;
+      align-items: center;
+      gap: 0.7rem;
+      margin-bottom: 0.6rem;
+    }
+    .card-header h2 {
+      margin: 0;
+      font-size: 1.02rem;
+      font-weight: 600;
+      color: var(--text);
+      letter-spacing: -0.01em;
+    }
+    .section-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 32px;
+      height: 32px;
+      padding: 0 0.55rem;
+      border-radius: 16px;
+      background: linear-gradient(135deg, var(--accent-a), var(--accent-b));
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: #1a0a33;
+      flex-shrink: 0;
+      letter-spacing: 0.02em;
+    }
+
+    .card-body p {
+      margin: 0.55rem 0;
+      color: var(--text-2);
+      font-size: 0.92rem;
+      line-height: 1.6;
+    }
+    .card-body p:first-child { margin-top: 0; }
+    .card-body p:last-child { margin-bottom: 0; }
+
+    .card-body ul {
+      margin: 0.6rem 0;
+      padding-left: 1.2rem;
+      color: var(--text-2);
+      font-size: 0.92rem;
+    }
+    .card-body li { margin: 0.4rem 0; line-height: 1.55; }
+    .card-body li::marker { color: var(--accent-a); }
+
+    .card-body strong { color: var(--text); font-weight: 600; }
+
+    /* Contact pill button */
+    .contact-email {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      margin-top: 0.5rem;
+      padding: 0.6rem 1.1rem;
+      background: #fff;
+      color: #000;
+      border-radius: 24px;
+      font-weight: 500;
+      font-size: 0.85rem;
+      border-bottom: none;
+      transition: background 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .contact-email:hover {
+      background: #e8e8e8;
+      color: #000;
+      transform: translateY(-1px);
+      box-shadow: 0 6px 18px rgba(255, 255, 255, 0.12);
+      border-bottom: none;
+    }
+    .contact-email:focus-visible { outline-offset: 4px; }
+
+    /* ===== Footer ===== */
+    .site-footer {
+      margin-top: 2.5rem;
+      padding-top: 1.75rem;
+      border-top: 1px solid rgba(255, 255, 255, 0.06);
+      text-align: center;
+      color: var(--text-footer);
+      font-size: 0.82rem;
+      line-height: 1.7;
+    }
+    .site-footer p { margin: 0.25rem 0; }
+    .site-footer strong { color: var(--text-2); font-weight: 600; }
+    .site-footer a { color: var(--text-2); border-bottom-color: transparent; }
+    .site-footer a:hover { color: #fff; border-bottom-color: transparent; }
+
+    /* ===== Responsive ===== */
+    @media (max-width: 600px) {
+      .container { padding-top: 60px; }
+      h1 { font-size: 1.65rem; }
+      .subtitle { font-size: 0.92rem; }
+      .policy-card { padding: 1rem 1.05rem 1.05rem; }
+      .card-header h2 { font-size: 0.98rem; }
+      .card-body p,
+      .card-body ul { font-size: 0.88rem; }
+      .meta-card { padding: 1rem 1.05rem; gap: 0.85rem 1.1rem; }
+    }
+
+    @media (max-width: 480px) {
+      .meta-card { grid-template-columns: 1fr; }
+    }
+
+    @media (max-width: 380px) {
+      h1 { font-size: 1.45rem; }
+      .card-body p,
+      .card-body ul { font-size: 0.85rem; }
+    }
+
+    /* ===== Reduced motion ===== */
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-delay: 0s !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <main class="container">
+
+    <header class="page-header">
+      <h1>Privacy Policy</h1>
+      <p class="subtitle">BeatBlocker</p>
+
+      <div class="meta-card">
+        <div class="meta-item">
+          <span class="meta-label">Effective date</span>
+          <span class="meta-value">12 December 2026</span>
+        </div>
+        <div class="meta-item">
+          <span class="meta-label">Last updated</span>
+          <span class="meta-value">12 December 2026</span>
+        </div>
+        <div class="meta-item">
+          <span class="meta-label">Contact</span>
+          <a class="meta-value meta-link" href="mailto:crp157@proton.me">crp157@proton.me</a>
+        </div>
+      </div>
+    </header>
+
+    <aside class="intro-card">
+      <p>This Privacy Policy applies to the mobile game <strong>BeatBlocker</strong> (the “Game”), published on Google Play by <strong>Crep</strong> (the “Developer”, “we”, “us”, or “our”). The Developer is based in Ukraine.</p>
+      <p>Contact email for privacy questions: <a href="mailto:crp157@proton.me">crp157@proton.me</a>.</p>
+      <p>By installing or playing the Game, you agree to this Privacy Policy. If you do not agree, please do not use the Game.</p>
+    </aside>
+
+    <div class="policy-list">
+
+      <!-- 1 -->
+      <article class="policy-card">
+        <header class="card-header">
+          <span class="section-num">01</span>
+          <h2>Summary</h2>
+        </header>
+        <div class="card-body">
+          <p>BeatBlocker is a rhythm arcade game. Balls synchronized with music fall from the top of the screen, and the player moves a shield at the bottom to catch them. One missed ball ends the run. The Game includes 40 built-in tracks across four difficulty levels (EASY, NORMAL, HARD, EXTREME), player XP, coins, track unlocks, a skin shop, and a tutorial.</p>
+          <p>The Game works offline. Internet access is used only for advertising through Google AdMob and for Google UMP consent messages. Gameplay does not depend on an internet connection.</p>
+          <p>The Game has no accounts, no registration, no leaderboards, no multiplayer, no social features and no in-app purchases. Game progress and settings are stored locally on your device. We do not operate a server, we do not use Firebase, Google Play Games Services or any developer cloud storage, and we do not receive your game progress or personal data.</p>
+          <p>The Game shows advertising through Google AdMob. AdMob is a third-party service that may collect and process certain data, including your advertising identifier, as described in Section 8 of this Policy.</p>
+        </div>
+      </article>
+
+      <!-- 2 -->
+      <article class="policy-card">
+        <header class="card-header">
+          <span class="section-num">02</span>
+          <h2>Data we collect directly</h2>
+        </header>
+        <div class="card-body">
+          <p>We do not collect personal data from you. Specifically, we do not collect or receive:</p>
+          <ul>
+            <li>your name, email address, phone number or account data, because the Game has no registration or account and uses a single local profile;</li>
+            <li>your game progress, best completion percentages, XP, level, coins, unlocked tracks, unlocked skins, sound calibration settings or any other gameplay data;</li>
+            <li>imported audio files, custom track names, generated beatmaps or drawn skins;</li>
+            <li>crash reports or usage analytics, because the Game does not include developer-operated analytics or crash-reporting services;</li>
+            <li>payment or purchase history, because the Game has no in-app purchases or subscriptions;</li>
+            <li>your precise location, contacts, camera, microphone or files.</li>
+          </ul>
+        </div>
+      </article>
+
+      <!-- 3 -->
+      <article class="policy-card">
+        <header class="card-header">
+          <span class="section-num">03</span>
+          <h2>Local storage</h2>
+        </header>
+        <div class="card-body">
+          <p>All Game data is stored locally on your device, including:</p>
+          <ul>
+            <li>settings and progress, such as settings, coins, XP, records, unlocked skins and tracks, and sound calibration;</li>
+            <li>imported music and generated beatmaps for your custom tracks;</li>
+            <li>images you create for custom skins.</li>
+          </ul>
+          <p>We do not have access to this local data. You can delete it by clearing the Game’s data in Android settings (Settings, Apps, BeatBlocker, Storage, Clear data) or by uninstalling the Game.</p>
+        </div>
+      </article>
+
+      <!-- 4 -->
+      <article class="policy-card">
+        <header class="card-header">
+          <span class="section-num">04</span>
+          <h2>Android Auto Backup</h2>
+        </header>
+        <div class="card-body">
+          <p>The Game enables Android Auto Backup. This is an operating system feature, not a Developer-operated backup service. If Auto Backup is enabled on your device, Android may copy the Game’s local data to your own Google Drive account so it can be restored on your devices. This backup is controlled by you and by your device and Google account settings, not by us, and we do not have access to it.</p>
+          <p>You can disable or manage Android backups in your device settings. If you want to remove an existing backup, you can do so in your Google account backup settings.</p>
+        </div>
+      </article>
+
+      <!-- 5 -->
+      <article class="policy-card">
+        <header class="card-header">
+          <span class="section-num">05</span>
+          <h2>Imported music and custom content</h2>
+        </header>
+        <div class="card-body">
+          <p>You can import your own audio files, give them a custom name, and draw your own skins. This content is stored locally on your device and is not uploaded, published or shown to other players. There are no leaderboards, no multiplayer, no friends, no chat, no clans, no gifts, no comments and no sharing of results in social networks.</p>
+          <p>You are responsible for ensuring that you have the necessary rights and permissions to import and use any music or other content you add to the Game.</p>
+        </div>
+      </article>
+
+      <!-- 6 -->
+      <article class="policy-card">
+        <header class="card-header">
+          <span class="section-num">06</span>
+          <h2>Permissions and device capabilities</h2>
+        </header>
+        <div class="card-body">
+          <p>The Game uses the following Android permissions and capabilities:</p>
+          <p><strong>Internet and network state (INTERNET, ACCESS_NETWORK_STATE)</strong> — Used for advertising through Google AdMob and for the Google UMP consent form.</p>
+          <p><strong>Advertising identifier and ad services permissions (AD_ID, ACCESS_ADSERVICES_AD_ID, ACCESS_ADSERVICES_ATTRIBUTION, ACCESS_ADSERVICES_TOPICS)</strong> — Used by Google’s advertising and Privacy Sandbox services for advertising purposes.</p>
+          <p><strong>Wake lock and foreground service (WAKE_LOCK, FOREGROUND_SERVICE)</strong> — Included as transitive permissions of the advertising and WorkManager libraries. The Game itself does not run in the background and does not perform tracking.</p>
+          <p>The Game does not request access to storage or media (import uses the Android system file picker, which does not require such permission), camera, microphone, vibration, notifications, license verification or anti-cheat services.</p>
+        </div>
+      </article>
+
+      <!-- 7 -->
+      <article class="policy-card">
+        <header class="card-header">
+          <span class="section-num">07</span>
+          <h2>Third-party SDKs and services</h2>
+        </header>
+        <div class="card-body">
+          <p>The Game uses:</p>
+          <ul>
+            <li>Google AdMob for advertising;</li>
+            <li>Google User Messaging Platform (UMP) for advertising consent;</li>
+            <li>AndroidX and Google Play Core components included transitively through the advertising libraries.</li>
+          </ul>
+          <p>The Game does not use Firebase (including Analytics, Crashlytics, Firestore, Realtime Database or Remote Config), Google Play Games Services, Unity Ads, AppLovin, IronSource, LevelPlay, Facebook SDK, OneSignal, Sentry, GameAnalytics, Unity Analytics, PlayFab, Photon, Adjust, AppsFlyer or Google Play Billing.</p>
+        </div>
+      </article>
+
+      <!-- 8 -->
+      <article class="policy-card">
+        <header class="card-header">
+          <span class="section-num">08</span>
+          <h2>Advertising and consent</h2>
+        </header>
+        <div class="card-body">
+          <p>The Game displays advertising through Google AdMob. Ad formats used are interstitial and rewarded. There are no banner or native ads.</p>
+          <p>Rewarded ads give the player in-game coins and can be started from the in-game shop, from the not-enough-coins dialog, and from the double-coins option on the result screen. Interstitial ads are shown only at natural pauses (leaving the result screen and starting a new level from the menu), with frequency limits.</p>
+          <p>Whether advertising is personalized is controlled through Google UMP. In regions where the law requires it, including the European Economic Area and the United Kingdom, you can choose personalized or non-personalized advertising, and the Game shows an Ad privacy options entry in its settings when UMP requires it.</p>
+          <p>AdMob may collect and process data such as your advertising identifier (Advertising ID), IP address, device and app technical information, ad interaction information such as impressions and clicks, and diagnostic information. This data is collected and processed by Google and its advertising partners under Google’s own privacy policies, not by us. We do not receive personal data about you; we only see aggregated statistics such as impressions, revenue and country in the AdMob console.</p>
+          <p>You can learn about how Google uses data from apps that use its services here: <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">https://policies.google.com/technologies/partner-sites</a></p>
+          <p>You can manage or reset your advertising identifier and opt out of personalized advertising in your Android device settings, typically under Settings, Google, Ads. You can also review Google’s Privacy Policy at <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">https://policies.google.com/privacy</a></p>
+        </div>
+      </article>
+
+      <!-- 9 -->
+      <article class="policy-card">
+        <header class="card-header">
+          <span class="section-num">09</span>
+          <h2>Internet access and data transmission</h2>
+        </header>
+        <div class="card-body">
+          <p>The Game works offline. Internet access is used only for advertising through AdMob and for Google UMP consent messages. We do not transmit your game progress, imported music, custom skins or settings to any server operated by us.</p>
+        </div>
+      </article>
+
+      <!-- 10 -->
+      <article class="policy-card">
+        <header class="card-header">
+          <span class="section-num">10</span>
+          <h2>Children’s privacy</h2>
+        </header>
+        <div class="card-body">
+          <p>The Game is intended for users aged 13 and older and is not directed to children, although the gameplay itself may be suitable for younger users. We do not knowingly collect personal data from children. Because we do not collect personal data through the Game, we do not maintain personal data about children.</p>
+          <p>If you are a parent or guardian and believe that a child has used the Game in a way that raises a privacy concern, please contact us at <a href="mailto:crp157@proton.me">crp157@proton.me</a>.</p>
+          <p>Advertising is provided by Google AdMob and is subject to Google’s policies, including its policies on advertising to children. We do not knowingly request or serve personalized advertising to children.</p>
+        </div>
+      </article>
+
+      <!-- 11 -->
+      <article class="policy-card">
+        <header class="card-header">
+          <span class="section-num">11</span>
+          <h2>Your rights and data deletion</h2>
+        </header>
+        <div class="card-body">
+          <p>Because we do not collect or maintain personal data about you, we generally cannot identify you or provide access to personal data about you. You may still contact us at <a href="mailto:crp157@proton.me">crp157@proton.me</a> with any privacy question or request.</p>
+          <p>You can delete all local Game data by clearing the Game’s data in Android settings (Settings, Apps, BeatBlocker, Storage, Clear data) or by uninstalling the Game. You can delete individual imported tracks inside the Game. The Game does not provide a separate in-game progress reset button; clearing the Game’s data is the way to reset progress. If Android Auto Backup is enabled, a copy may remain in your Google account backup, which you can manage in your Android and Google account settings.</p>
+          <p>If you are located in a region with data protection laws such as the GDPR, you may have rights regarding personal data. Since we do not collect personal data through the Game, we may not be able to fulfill a request to access, correct or delete personal data that we do not hold. Requests relating to data processed by Google AdMob should be directed to Google in accordance with Google’s privacy policies.</p>
+        </div>
+      </article>
+
+      <!-- 12 -->
+      <article class="policy-card">
+        <header class="card-header">
+          <span class="section-num">12</span>
+          <h2>Security</h2>
+        </header>
+        <div class="card-body">
+          <p>We take reasonable measures to keep the Game simple and privacy-friendly. Because game data is stored locally and we do not receive your game progress or preferences, the main protection for your data is the security of your own device. Please use device lock, system updates and other security measures appropriate for your device.</p>
+        </div>
+      </article>
+
+      <!-- 13 -->
+      <article class="policy-card">
+        <header class="card-header">
+          <span class="section-num">13</span>
+          <h2>Third-party links</h2>
+        </header>
+        <div class="card-body">
+          <p>The Game does not contain links to the Developer’s website, the Developer’s Google Play developer page, social networks, donation pages or other external websites. The only external action is the system Google UMP Ad privacy options form, which is provided by Google.</p>
+          <p>This Privacy Policy is hosted on GitHub at <a href="https://crep-dev.github.io/beatblocker-privacy-policy/" target="_blank" rel="noopener">https://crep-dev.github.io/beatblocker-privacy-policy/</a>. When you open this policy page, GitHub may process technical information such as your IP address as described in GitHub’s Privacy Statement. This processing relates to viewing the policy page, not to the Game’s functionality.</p>
+        </div>
+      </article>
+
+      <!-- 14 -->
+      <article class="policy-card">
+        <header class="card-header">
+          <span class="section-num">14</span>
+          <h2>Changes to this Privacy Policy</h2>
+        </header>
+        <div class="card-body">
+          <p>We may update this Privacy Policy from time to time. The updated version will be posted at <a href="https://crep-dev.github.io/beatblocker-privacy-policy/" target="_blank" rel="noopener">https://crep-dev.github.io/beatblocker-privacy-policy/</a> with a new “Last updated” date. If changes are material, we will take reasonable steps to inform users as required by applicable law or Google Play policies.</p>
+        </div>
+      </article>
+
+      <!-- 15 -->
+      <article class="policy-card">
+        <header class="card-header">
+          <span class="section-num">15</span>
+          <h2>Contact</h2>
+        </header>
+        <div class="card-body">
+          <p>For questions about this Privacy Policy or the Game’s privacy practices, contact:</p>
+          <p><strong>Developer:</strong> Crep<br>
+             <strong>Country:</strong> Ukraine</p>
+          <a class="contact-email" href="mailto:crp157@proton.me">✉️ crp157@proton.me</a>
+        </div>
+      </article>
+
+    </div>
+
+    <footer class="site-footer">
+      <p><strong>Crep</strong> · BeatBlocker · Ukraine</p>
+      <p><a href="mailto:crp157@proton.me">crp157@proton.me</a></p>
+      <p>
+        <a href="https://crep-dev.github.io/beatblocker-privacy-policy/" target="_blank" rel="noopener">Privacy Policy</a>
+      </p>
+    </footer>
+
+  </main>
+
+  <script>
+    (function () {
+      // Staggered entrance — capped at 0.6s
+      document.querySelectorAll(".policy-card").forEach(function (card, i) {
+        card.style.animationDelay = Math.min(i * 0.05, 0.6) + "s";
+      });
+    })();
+  </script>
+
+</body>
+</html>
